@@ -1,5 +1,5 @@
 [//]: # (### Hi there 👋)
-### Homepage & Blog: 
+### Homepage & Blog: TODO
 <!-- ### LinkedIn Profile: [LinkedIn](https://www.linkedin.com/in/jayfu0/), My Homepage: [Notion](https://jayfu.notion.site/Jay-Fu-1ea896947852456593cb996026feeaee) (deprecated) -->
 
 ### 🧭 Projects
